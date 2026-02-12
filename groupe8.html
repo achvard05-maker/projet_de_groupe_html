@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>PRESENTATION DU GROUPE 8</title>
+        <style>
+            *{
+                margin: 0px;
+                padding: 0px;
+            }
+            body{
+                min-height: 100vh;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            }
+            nav{
+                background-color: white ;
+                box-shadow: 3px 3px 3px  rgba(0, 0, 0, 0.1);
+            }
+            nav ul{
+                width: 100%;
+                list-style: none;
+                display: flex; 
+                justify-content: flex-end;
+                align-items: center; 
+            }
+            nav li{
+                height: 50px;
+            }
+            nav a{
+                height: 100%;
+                padding: 0 30px;
+                text-decoration: none;
+                display: flex;
+                align-items: center; 
+                color: black;
+            }
+            .x225{
+                display: none;
+            }
+            nav a:hover{
+                background-color: #f0f0f0;
+            }
+            nav li:first-child{
+                margin-right: auto; 
+            }
+            .menu{
+                position: fixed;
+                top: 0;
+                right: 0;
+                height: 100vh;
+                width: 250px;
+                z-index: 999;
+                background-color: white;
+                box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                justify-content: flex-start;
+            }
+            .menu li{
+                width: 100%;  
+            }
+            @media(max-width: 800px){
+                .hidesurtle{
+                    display: none;
+                }
+                .x225{
+                    display: block;
+                }
+            }
+            .present{
+                text-align: center;
+            }
+            img{
+               border-radius: 15px;
+
+            }
+            .photo{
+             height: 100%;
+                text-decoration: none;
+                display: flex;
+                align-items: center; 
+               margin: 0 40px;
+               padding: 0 40px;
+               backdrop-filter: blur(2px); 
+               box-shadow: inset 0 0 8px 1px hsl(0, 0%, 100%, 0.3); 
+                 background: hsl(0, 0%, 100%, 0.2);    
+             }
+             .image{
+                  margin: 10px;
+  background: hsl(0, 0%, 100%, 0.2);
+   width: 200px;
+  height: 110px;
+  border-radius: 15px; 
+  border: 3px solid hsl(0, 0%, 100%, 0.3);
+  backdrop-filter: blur(2px); 
+  box-shadow: inset 0 0 8px 1px hsl(0, 0%, 100%, 0.3);
+             }
+           
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="x200">
+           <nav>
+            <ul class="menu">
+                <li onclick=hidemenu()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="black"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+                <li><a href="#">Acceuille</a></li>
+                <li><a href="#">A propos de Nous</a></li>
+                <li><a href="#">Contacts</a></li>
+            </ul>
+            <ul>
+                <li ><a href="#">GROUPE Ⅷ</a></li>
+                <li class="hidesurtle"><a href="#">Acceuille</a></li>
+                <li class="hidesurtle"><a href="#">A propos de Nous</a></li>
+                <li class="hidesurtle"><a href="#">Contacts</a></li>
+                 <li class="x225" onclick=showmenu()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="black"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+            </ul>
+           </nav>
+
+           <script>
+            function showmenu(){
+              const menu =  document.querySelector('.menu')
+              menu.style.display = 'flex'
+            }
+            function hidemenu(){
+              const menu =  document.querySelector('.menu') 
+                menu.style.display = 'none'
+            }
+           </script>
+            </div>
+        </header>
+        <main>
+            <div class="present"><br><br><br>
+                <h1>Nous somme le groupe Ⅷ</h1><br>
+                <h1>Ceci est notre presentation</h><br><br><br><br><br>
+            </div>
+            <div>
+              <div class="photo" >
+                <div class="image">
+                 <img src="C:\Users\achva\Downloads\jko.jpg" alt="photo" width="50%" height="50%"/>
+                 <ol>
+                    <li>DJIGBANI</li>
+                    <li>TC1-B</li>
+                 </ol>
+                </div>
+                 <div class="image">
+                 <img src="C:\Users\achva\Downloads\jko.jpg" alt="photo" width="50%" height="50%"/>
+                 <ol>
+                    <li>DJIGBANI</li>
+                    <li>TC1-B</li>
+                 </ol>
+                </div>
+                 <div class="image">
+                <img src="C:\Users\achva\Downloads\jko.jpg" alt="photo" width="50%" height="50%"/>
+                <ol>
+                    <li>DJIGBANI</li>
+                    <li>TC1-B</li>
+                </ol>
+                </div>
+                 <div class="image">
+                <img src="C:\Users\achva\Downloads\jko.jpg" alt="photo" width="50%" height="50%"/>
+                <ol>
+                    <li>DJIGBANI</li>
+                    <li>TC1-B</li>
+                </ol>
+                </div>
+                 <div class="image">
+                <img src="C:\Users\achva\Downloads\jko.jpg" alt="photo" width="50%" height="50%"/>
+                <ol>
+                    <li>DJIGBANI</li>
+                    <li>TC1-B</li>
+                </ol>
+                </div>
+                 <div class="image">
+                <img src="C:\Users\achva\Downloads\jko.jpg" alt="photo" width="50%" height="50%"/>
+                <ol>
+                    <li>DJIGBANI</li>
+                    <li>TC1-B</li>
+                </ol>
+                </div>
+              </div>
+            </div>
+            <div>
+                <h1> A PROPOS DE NOUS</h1>
+            </div>
+           
+        </main>
+    </body>
+    <footer>
+        <h1>CONTACTS</h1>
+    </footer>
+</html>
